@@ -37,5 +37,3 @@ python selftest.py --launch
 **License:** MIT. Do whatever you want, but don’t complain if the AI launches the wrong thing.
 
 ---
-
-Let me know if you need any part of the text refined or expanded!
